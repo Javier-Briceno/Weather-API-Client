@@ -1,0 +1,21 @@
+[project]
+name = "weather-api-client"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["python-dotenv>=1", "requests>=2.27"]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.15",
+]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B"]
+ignore = ["E741"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
